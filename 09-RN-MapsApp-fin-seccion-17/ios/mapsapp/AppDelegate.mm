@@ -8,7 +8,7 @@
 
 - (BOOL)application:(UIApplication *)application didFinishLaunchingWithOptions:(NSDictionary *)launchOptions
 {
-  [GMSServices provideAPIKey:@"AIzaSyBvta4Vt5_2eTxBUtlAGriewFVDe95I17o"];
+  [GMSServices provideAPIKey:@"xxxxxxxxxxxxx"];
 
   self.moduleName = @"mapsapp";
   // You can add your custom initial props in the dictionary below.
